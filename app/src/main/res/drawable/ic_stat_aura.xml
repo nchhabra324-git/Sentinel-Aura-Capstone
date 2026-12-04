@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small white shield with an exclamation mark: used in notifications. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M12,2 L4,5 L4,11 C4,16.5 7.4,20.7 12,22 C16.6,20.7 20,16.5 20,11 L20,5 Z M11,7 L13,7 L13,12.5 L11,12.5 Z M11,14.5 L13,14.5 L13,16.5 L11,16.5 Z" />
+</vector>
